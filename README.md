@@ -32,5 +32,3 @@ I'm a Statistics student with a focus on quantitative finance and machine learni
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) ![Interactive Brokers](https://img.shields.io/badge/Interactive_Brokers-D2232A?style=flat-square)
 
 ![Profile views](https://komarev.com/ghpvc/?username=Lorenzo3dv&style=flat-square&color=blueviolet)
-
-![Profile views](https://komarev.com/ghpvc/?username=Lorenzo3dv&style=flat-square&color=blueviolet)
