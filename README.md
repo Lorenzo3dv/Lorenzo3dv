@@ -11,8 +11,6 @@ Lavoro all'incrocio tra **quant finance** e **machine learning**: mi interessano
 
 ### 📊 Statistiche GitHub
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Lorenzo3dv&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lorenzo3dv&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com/?user=Lorenzo3dv&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lorenzo3dv&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
