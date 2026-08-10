@@ -2,7 +2,6 @@
 
 I'm a Statistics student with a focus on quantitative finance and machine learning. I'm drawn to where market microstructure meets data — options, implied volatility, and models I can build and understand end-to-end rather than treat as black boxes.
 
-- 🔭 Currently building: Python tools for market analysis (implied volatility surfaces, Interactive Brokers data) and neural networks from scratch
 - 📚 Studying: Statistics, with a focus on quantitative finance and applied machine learning
 - 🧠 Interests: options pricing, volatility modeling, deep learning, quantitative research
 - 🌍 Based in: Italy
