@@ -17,8 +17,10 @@ Streams live option data from Interactive Brokers and plots the implied volatili
 
 <a href="https://github.com/Lorenzo3dv/live_volatily_surface"><img src="https://raw.githubusercontent.com/Lorenzo3dv/live_volatily_surface/main/docs/demo.gif" width="600" alt="Volatility surface demo" /></a>
 
-**Conditional Volatility of the S&P 500** · R · BSc thesis
-ARIMA and GARCH-family models on S&P 500 log-returns: estimation, diagnostics and model comparison.
+**[Conditional Volatility Models for the S&P 500](https://github.com/Lorenzo3dv/conditional-volatility-models-SP500)** · R · BSc thesis (110/110)
+GARCH, GJR-GARCH and EGARCH on 26 years of daily S&P 500 returns: estimation, parameter-stability tests and an out-of-sample forecast comparison (2020-2024) with MSE, QLIKE and Diebold-Mariano tests. EGARCH with skew-t innovations performs best, capturing the leverage effect.
+
+<a href="https://github.com/Lorenzo3dv/conditional-volatility-models-SP500"><img src="https://raw.githubusercontent.com/Lorenzo3dv/conditional-volatility-models-SP500/main/figures/ch3_in_sample_volatility.png" width="600" alt="In-sample conditional volatility" /></a>
 
 ---
 
