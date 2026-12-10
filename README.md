@@ -1,8 +1,8 @@
 ### Hi, I'm Lorenzo 👋
 
-MSc student in Statistical and Actuarial Sciences (Data Science track) at the University of Trieste, BSc in Statistics (110/110). I focus on quantitative finance: statistical modelling, volatility and machine learning applied to markets, with models I can build and understand end to end.
+MSc student in Statistics at the University of Trieste, BSc in Statistics (110/110). I focus on quantitative finance: statistical modelling, volatility and machine learning applied to markets, with models I can build and understand end to end.
 
-- 📚 **Studying:** MSc in Statistical and Actuarial Sciences, University of Trieste (expected 2027)
+- 📚 **Studying:** MSc in Statistics
 - 💼 **Previously:** Data Governance & Quality Analyst for Generali Investments Holding
 - 🧠 **Interests:** volatility modelling, options, time series, machine learning for trading
 - 🎯 **Looking for:** quantitative internships in 2027
@@ -10,7 +10,7 @@ MSc student in Statistical and Actuarial Sciences (Data Science track) at the Un
 
 ---
 
-### Projects
+### Relevant Projects
 
 **[Live Implied Volatility Surface](https://github.com/Lorenzo3dv/live_volatily_surface)** · Python, Interactive Brokers API
 Streams live option data from Interactive Brokers and plots the implied volatility surface and front-month skew in real time. Includes an offline demo mode.
